@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aakash Sharma — Java Developer & Software Developer based in Jaipur, India. B.Tech Student passionate about building scalable solutions." />
+  <meta name="keywords" content="Aakash Sharma, Java Developer, Software Developer, Jaipur, Portfolio, Spring Boot, BCA" />
+  <meta property="og:title" content="Aakash Sharma | Java Developer" />
+  <meta property="og:description" content="Next-generation portfolio of Aakash Sharma — Java Developer & Software Developer" />
+  <meta name="theme-color" content="#050505" />
+  <title>Aakash Sharma — Java Developer</title>
+ 
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;600&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+ 
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+ 
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+ 
+  <!-- ═══════════════════════ LOADING SCREEN ═══════════════════════ -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__code">
+        <span class="loader__line">Initializing<span class="blink">_</span></span>
+        <span class="loader__progress-label" id="loaderPercent">0%</span>
+      </div>
+      <div class="loader__bar-wrap">
+        <div class="loader__bar" id="loaderBar"></div>
+      </div>
+      <div class="loader__name">AAKASH SHARMA</div>
+    </div>
+  </div>
+ 
+  <!-- ═══════════════════════ CURSOR ═══════════════════════ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+ 
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav class="nav" id="navbar">
+    <a href="#hero" class="nav__logo">
+      <span class="nav__logo-bracket">&lt;</span>AS<span class="nav__logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about"        class="nav__link">About</a></li>
+      <li><a href="#skills"       class="nav__link">Skills</a></li>
+      <li><a href="#projects"     class="nav__link">Projects</a></li>
+      <li><a href="#experience"   class="nav__link">Experience</a></li>
+      <li><a href="#achievements" class="nav__link">Achievements</a></li>
+      <li><a href="#contact"      class="nav__link">Contact</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="nav__theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <a href="#contact" class="btn btn--sm btn--primary">Hire Me</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="mobileNavClose"><i class="fas fa-times"></i></button>
+    <ul class="mobile-nav__links">
+      <li><a href="#about"        class="mobile-nav__link">About</a></li>
+      <li><a href="#skills"       class="mobile-nav__link">Skills</a></li>
+      <li><a href="#projects"     class="mobile-nav__link">Projects</a></li>
+      <li><a href="#experience"   class="mobile-nav__link">Experience</a></li>
+      <li><a href="#achievements" class="mobile-nav__link">Achievements</a></li>
+      <li><a href="#contact"      class="mobile-nav__link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav__actions">
+      <a href="Aakash_Sharma_Resume.docx" class="btn btn--primary" download="Aakash_Sharma_Resume.docx">Download Resume</a>
+    </div>
+  </div>
+ 
+  <!-- ═══════════════════════ HERO SECTION ═══════════════════════ -->
+  <section id="hero" class="hero">
+    <canvas id="heroCanvas" class="hero__canvas"></canvas>
+    <div class="hero__particles" id="heroParticles"></div>
+    <div class="hero__glow"></div>
+ 
+    <div class="hero__content">
+      <div class="hero__left">
+        <div class="hero__eyebrow reveal-up">
+          <span class="hero__status-dot"></span>
+          <span>Available for opportunities</span>
+        </div>
+ 
+        <h1 class="hero__name">
+          <span class="hero__name-line reveal-up" data-delay="0.1">AAKASH</span>
+          <span class="hero__name-line hero__name-line--accent reveal-up" data-delay="0.2">SHARMA</span>
+        </h1>
+ 
+        <div class="hero__role reveal-up" data-delay="0.35">
+          <span class="hero__role-prefix">I build </span>
+          <span class="hero__typed" id="heroTyped"></span>
+          <span class="hero__cursor">|</span>
+        </div>
+ 
+        <p class="hero__bio reveal-up" data-delay="0.45">
+          Java Developer &amp; Software Engineer crafting scalable, high-performance solutions.
+          B.Tech Student at Jaipur, Rajasthan — turning complex problems into elegant code.
+        </p>
+ 
+        <div class="hero__actions reveal-up" data-delay="0.55">
+          <a href="#projects" class="btn btn--primary btn--magnetic">
+            <span>View Projects</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="Aakash_Sharma_Resume.docx" class="btn btn--ghost btn--magnetic" download="Aakash_Sharma_Resume.docx">
+            <i class="fas fa-download"></i>
+            <span>Resume</span>
+          </a>
+        </div>
+ 
+        <div class="hero__stack reveal-up" data-delay="0.65">
+          <span class="hero__stack-label">Core Stack</span>
+          <div class="hero__stack-pills">
+            <span class="pill">Java</span>
+            <span class="pill">Spring Boot</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">Git</span>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="hero__right reveal-up" data-delay="0.3">
+        <div class="hero__photo-container">
+          <div class="hero__photo-ring hero__photo-ring--1"></div>
+          <div class="hero__photo-ring hero__photo-ring--2"></div>
+          <div class="hero__photo-frame">
+            <div class="hero__avatar hero__avatar--has-photo" id="heroAvatar">
+              <img
+                src="AAKASH.jpg?v=4"
+                alt="Aakash Sharma"
+                class="hero__avatar-img"
+                onerror="this.style.display='none'"
+              />
+              <div class="hero__avatar-initials">AS</div>
+            </div>
+          </div>
+          <div class="hero__badge hero__badge--1 float-anim">
+            <i class="fab fa-java"></i><span>Java</span>
+          </div>
+          <div class="hero__badge hero__badge--2 float-anim" style="animation-delay:.4s">
+            <i class="fas fa-leaf"></i><span>Spring</span>
+          </div>
+          <div class="hero__badge hero__badge--3 float-anim" style="animation-delay:.8s">
+            <i class="fas fa-database"></i><span>MySQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="hero__scroll-cue">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ ABOUT SECTION ═══════════════════════ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Who I Am</span>
+        <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+      </div>
+ 
+      <div class="about__grid">
+        <div class="about__text scroll-reveal">
+          <p class="about__lead">
+            I'm a passionate Java Developer and B.Tech student based in Jaipur, Rajasthan,
+            obsessed with writing clean, efficient code that scales.
+          </p>
+          <p>
+            My journey started with a curiosity for how things work under the hood —
+            and evolved into a deep love for backend systems, REST APIs, and database optimization.
+            I believe great software is built at the intersection of precision engineering and creative problem-solving.
+          </p>
+          <p>
+            When I'm not coding, I'm contributing to open-source, participating in hackathons,
+            and continuously leveling up through competitive programming.
+          </p>
+ 
+          <div class="about__info-grid">
+            <div class="about__info-item">
+              <span class="about__info-label">Location</span>
+              <span class="about__info-value"><i class="fas fa-map-marker-alt"></i> Jaipur, Rajasthan, India</span>
+            </div>
+            <div class="about__info-item">
+              <span class="about__info-label">Education</span>
+              <span class="about__info-value"><i class="fas fa-graduation-cap"></i> B.Tech Student</span>
+            </div>
+            <div class="about__info-item">
+              <span class="about__info-label">Focus</span>
+              <span class="about__info-value"><i class="fas fa-code"></i> Backend &amp; Full-Stack</span>
+            </div>
+            <div class="about__info-item">
+              <span class="about__info-label">Status</span>
+              <span class="about__info-value available"><i class="fas fa-circle"></i> Open to Work</span>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="about__stats scroll-reveal" data-delay="0.2">
+          <div class="stat-card glass">
+            <span class="stat-card__number" data-target="10">0</span><span class="stat-card__suffix">+</span>
+            <span class="stat-card__label">Projects Built</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-card__number" data-target="500">0</span><span class="stat-card__suffix">+</span>
+            <span class="stat-card__label">Problems Solved</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-card__number" data-target="5">0</span><span class="stat-card__suffix">+</span>
+            <span class="stat-card__label">Certifications</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-card__number" data-target="3">0</span><span class="stat-card__suffix">+</span>
+            <span class="stat-card__label">Hackathons</span>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Timeline -->
+      <div class="timeline scroll-reveal" data-delay="0.1">
+        <h3 class="timeline__heading">My Journey</h3>
+        <div class="timeline__track">
+ 
+          <div class="timeline__item">
+            <div class="timeline__content glass">
+              <span class="timeline__year">2022</span>
+              <h4>Started B.Tech Program</h4>
+              <p>Enrolled in Bachelor of Technology — diving deep into programming fundamentals, data structures, and algorithms.</p>
+            </div>
+            <div class="timeline__dot"></div>
+            <div></div>
+          </div>
+ 
+          <div class="timeline__item">
+            <div></div>
+            <div class="timeline__dot"></div>
+            <div class="timeline__content glass">
+              <span class="timeline__year">2023</span>
+              <h4>Discovered Java &amp; Backend Dev</h4>
+              <p>Fell in love with Java's ecosystem. Built first REST API with Spring Boot and deployed a production-ready application.</p>
+            </div>
+          </div>
+ 
+          <div class="timeline__item">
+            <div class="timeline__content glass">
+              <span class="timeline__year">2024</span>
+              <h4>First Internship &amp; Open Source</h4>
+              <p>Completed software development internship, contributed to open source projects, and started competitive programming journey.</p>
+            </div>
+            <div class="timeline__dot"></div>
+            <div></div>
+          </div>
+ 
+          <div class="timeline__item">
+            <div></div>
+            <div class="timeline__dot"></div>
+            <div class="timeline__content glass">
+              <span class="timeline__year">2025</span>
+              <h4>Hackathons &amp; Certifications</h4>
+              <p>Participated in multiple hackathons, earned industry certifications, and built a portfolio of real-world projects.</p>
+            </div>
+          </div>
+ 
+          <div class="timeline__item timeline__item--active">
+            <div class="timeline__content glass">
+              <span class="timeline__year">2026</span>
+              <h4>Seeking Full-Time Role</h4>
+              <p>Ready to contribute at scale — actively seeking Java Developer / Software Engineer positions to make an impact.</p>
+            </div>
+            <div class="timeline__dot timeline__dot--active"></div>
+            <div></div>
+          </div>
+ 
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ SKILLS SECTION ═══════════════════════ -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What I Know</span>
+        <h2 class="section-title">Tech <span class="text-gradient">Stack</span></h2>
+      </div>
+ 
+      <div class="skills__orb-container scroll-reveal">
+        <canvas id="skillsCanvas"></canvas>
+        <div class="skills__orb-hint">Hover over the orbs</div>
+      </div>
+ 
+      <div class="skills__grid">
+        <!-- Backend -->
+        <div class="skills__category scroll-reveal">
+          <h3 class="skills__category-title"><i class="fas fa-server"></i> Backend</h3>
+          <div class="skills__list">
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fab fa-java"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">Java</span>
+                <span class="skill-item__level">Advanced</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fas fa-leaf"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">Spring Boot</span>
+                <span class="skill-item__level">Proficient</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fas fa-database"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">MySQL</span>
+                <span class="skill-item__level">Proficient</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fas fa-server"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">REST APIs</span>
+                <span class="skill-item__level">Advanced</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Frontend -->
+        <div class="skills__category scroll-reveal" data-delay="0.1">
+          <h3 class="skills__category-title"><i class="fas fa-palette"></i> Frontend</h3>
+          <div class="skills__list">
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fab fa-html5"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">HTML5</span>
+                <span class="skill-item__level">Advanced</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fab fa-css3-alt"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">CSS3</span>
+                <span class="skill-item__level">Proficient</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fab fa-js-square"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">JavaScript</span>
+                <span class="skill-item__level">Intermediate</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fas fa-mobile-alt"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">Responsive Design</span>
+                <span class="skill-item__level">Proficient</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="76"></div></div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Tools -->
+        <div class="skills__category scroll-reveal" data-delay="0.2">
+          <h3 class="skills__category-title"><i class="fas fa-tools"></i> Tools &amp; Platforms</h3>
+          <div class="skills__list">
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fab fa-git-alt"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">Git</span>
+                <span class="skill-item__level">Advanced</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fab fa-github"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">GitHub</span>
+                <span class="skill-item__level">Advanced</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="83"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fas fa-brain"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">Problem Solving</span>
+                <span class="skill-item__level">Expert</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item__icon"><i class="fas fa-project-diagram"></i></div>
+              <div class="skill-item__info">
+                <span class="skill-item__name">System Design</span>
+                <span class="skill-item__level">Intermediate</span>
+              </div>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="68"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Tech Pills Marquee -->
+      <div class="skills__marquee scroll-reveal">
+        <div class="skills__marquee-track">
+          <span class="tech-pill"><i class="fab fa-java"></i> Java</span>
+          <span class="tech-pill"><i class="fas fa-leaf"></i> Spring Boot</span>
+          <span class="tech-pill"><i class="fas fa-database"></i> MySQL</span>
+          <span class="tech-pill"><i class="fab fa-html5"></i> HTML5</span>
+          <span class="tech-pill"><i class="fab fa-css3-alt"></i> CSS3</span>
+          <span class="tech-pill"><i class="fab fa-js-square"></i> JavaScript</span>
+          <span class="tech-pill"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="tech-pill"><i class="fab fa-github"></i> GitHub</span>
+          <span class="tech-pill"><i class="fas fa-brain"></i> DSA</span>
+          <span class="tech-pill"><i class="fas fa-server"></i> REST APIs</span>
+          <span class="tech-pill"><i class="fas fa-shield-alt"></i> Spring Security</span>
+          <span class="tech-pill"><i class="fas fa-key"></i> JWT Auth</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="tech-pill"><i class="fab fa-java"></i> Java</span>
+          <span class="tech-pill"><i class="fas fa-leaf"></i> Spring Boot</span>
+          <span class="tech-pill"><i class="fas fa-database"></i> MySQL</span>
+          <span class="tech-pill"><i class="fab fa-html5"></i> HTML5</span>
+          <span class="tech-pill"><i class="fab fa-css3-alt"></i> CSS3</span>
+          <span class="tech-pill"><i class="fab fa-js-square"></i> JavaScript</span>
+          <span class="tech-pill"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="tech-pill"><i class="fab fa-github"></i> GitHub</span>
+          <span class="tech-pill"><i class="fas fa-brain"></i> DSA</span>
+          <span class="tech-pill"><i class="fas fa-server"></i> REST APIs</span>
+          <span class="tech-pill"><i class="fas fa-shield-alt"></i> Spring Security</span>
+          <span class="tech-pill"><i class="fas fa-key"></i> JWT Auth</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ PROJECTS SECTION ═══════════════════════ -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What I've Built</span>
+        <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+      </div>
+ 
+      <div class="projects__filters scroll-reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="tools">Tools</button>
+      </div>
+ 
+      <div class="projects__grid" id="projectsGrid">
+ 
+        <article class="project-card glass tilt-card" data-category="backend">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fas fa-store"></i></div>
+            <div class="project-card__badges">
+              <span class="badge badge--blue">Java</span>
+              <span class="badge badge--purple">Spring Boot</span>
+              <span class="badge badge--green">MySQL</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">E-Commerce REST API</h3>
+          <p class="project-card__desc">
+            A fully-featured RESTful backend for an e-commerce platform. Includes user auth, product catalog, cart management, order processing, and payment integration with JWT security.
+          </p>
+          <div class="project-card__stack">
+            <span>Java 17</span><span>Spring Boot</span><span>Spring Security</span><span>MySQL</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/Aakashsharmax/student-management-system" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </article>
+ 
+        <article class="project-card glass tilt-card" data-category="fullstack">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fas fa-tasks"></i></div>
+            <div class="project-card__badges">
+              <span class="badge badge--blue">Java</span>
+              <span class="badge badge--yellow">HTML/CSS</span>
+              <span class="badge badge--orange">JS</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">Task Management App</h3>
+          <p class="project-card__desc">
+            A full-stack task management system with real-time updates, team collaboration, priority tagging, and deadline notifications. Built with a responsive, intuitive UI.
+          </p>
+          <div class="project-card__stack">
+            <span>Java</span><span>Spring MVC</span><span>HTML/CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/Aakashsharmax/student-management-system" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </article>
+ 
+        <article class="project-card glass tilt-card" data-category="backend">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fas fa-user-shield"></i></div>
+            <div class="project-card__badges">
+              <span class="badge badge--blue">Java</span>
+              <span class="badge badge--purple">JWT</span>
+              <span class="badge badge--green">Spring Security</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">Auth Microservice</h3>
+          <p class="project-card__desc">
+            A production-grade authentication microservice featuring JWT token management, OAuth2 integration, role-based access control, and rate limiting.
+          </p>
+          <div class="project-card__stack">
+            <span>Spring Security</span><span>JWT</span><span>Redis</span><span>MySQL</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/Aakashsharmax/student-management-system" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </article>
+ 
+        <article class="project-card glass tilt-card" data-category="tools">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fas fa-terminal"></i></div>
+            <div class="project-card__badges">
+              <span class="badge badge--blue">Java</span>
+              <span class="badge badge--gray">CLI</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">CLI Dev Toolkit</h3>
+          <p class="project-card__desc">
+            A command-line developer productivity toolkit with code scaffolding, environment management, and automated project setup templates for Java Spring Boot projects.
+          </p>
+          <div class="project-card__stack">
+            <span>Java</span><span>Picocli</span><span>Maven</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/Aakashsharmax/student-management-system" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </article>
+ 
+        <article class="project-card glass tilt-card" data-category="fullstack">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fas fa-blog"></i></div>
+            <div class="project-card__badges">
+              <span class="badge badge--blue">Java</span>
+              <span class="badge badge--yellow">HTML/CSS</span>
+              <span class="badge badge--purple">Spring Boot</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">Developer Blog Platform</h3>
+          <p class="project-card__desc">
+            A full-featured blog platform for developers with markdown support, syntax highlighting, tagging, search functionality, and an admin dashboard.
+          </p>
+          <div class="project-card__stack">
+            <span>Spring Boot</span><span>Thymeleaf</span><span>MySQL</span><span>Bootstrap</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/Aakashsharmax/student-management-system" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </article>
+ 
+        <article class="project-card glass tilt-card" data-category="backend">
+          <div class="project-card__glow"></div>
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="fas fa-chart-line"></i></div>
+            <div class="project-card__badges">
+              <span class="badge badge--blue">Java</span>
+              <span class="badge badge--orange">Analytics</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">Analytics Dashboard API</h3>
+          <p class="project-card__desc">
+            A high-performance analytics backend supporting real-time event tracking, aggregated metrics, custom report generation, and data export in multiple formats.
+          </p>
+          <div class="project-card__stack">
+            <span>Java</span><span>Spring Batch</span><span>MySQL</span><span>Charts.js</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/Aakashsharmax/student-management-system" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ EXPERIENCE SECTION ═══════════════════════ -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Work History</span>
+        <h2 class="section-title">Experience &amp; <span class="text-gradient">Internships</span></h2>
+      </div>
+ 
+      <div class="exp-timeline">
+        <div class="exp-item scroll-reveal">
+          <div class="exp-item__date"><span>Jun 2025 — Present</span></div>
+          <div class="exp-item__connector">
+            <div class="exp-item__dot exp-item__dot--active"></div>
+            <div class="exp-item__line"></div>
+          </div>
+          <div class="exp-item__card glass">
+            <div class="exp-item__header">
+              <div>
+                <h3 class="exp-item__role">Java Developer Intern</h3>
+                <span class="exp-item__company">Tech Startup, Jaipur</span>
+              </div>
+              <span class="badge badge--blue">Current</span>
+            </div>
+            <p>Working on backend services using Java and Spring Boot — designing RESTful APIs, optimizing database queries, and collaborating with a cross-functional team to ship product features.</p>
+            <div class="exp-item__achievements">
+              <span><i class="fas fa-check-circle"></i> Reduced API response time by 40%</span>
+              <span><i class="fas fa-check-circle"></i> Implemented JWT authentication system</span>
+              <span><i class="fas fa-check-circle"></i> Built 15+ REST endpoints</span>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="exp-item scroll-reveal" data-delay="0.15">
+          <div class="exp-item__date"><span>Jan 2025 — May 2025</span></div>
+          <div class="exp-item__connector">
+            <div class="exp-item__dot"></div>
+            <div class="exp-item__line"></div>
+          </div>
+          <div class="exp-item__card glass">
+            <div class="exp-item__header">
+              <div>
+                <h3 class="exp-item__role">Software Development Intern</h3>
+                <span class="exp-item__company">Digital Agency, Jaipur</span>
+              </div>
+              <span class="badge badge--purple">Internship</span>
+            </div>
+            <p>Developed and maintained web applications using Java and modern frontend technologies. Gained hands-on experience with Agile/Scrum workflows and version control best practices.</p>
+            <div class="exp-item__achievements">
+              <span><i class="fas fa-check-circle"></i> Delivered 3 client projects on time</span>
+              <span><i class="fas fa-check-circle"></i> Integrated third-party payment APIs</span>
+              <span><i class="fas fa-check-circle"></i> Mentored 2 junior interns</span>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="exp-item scroll-reveal" data-delay="0.3">
+          <div class="exp-item__date"><span>2022 — Present</span></div>
+          <div class="exp-item__connector">
+            <div class="exp-item__dot"></div>
+            <div class="exp-item__line"></div>
+          </div>
+          <div class="exp-item__card glass">
+            <div class="exp-item__header">
+              <div>
+                <h3 class="exp-item__role">B.Tech Student</h3>
+                <span class="exp-item__company">University, Jaipur, Rajasthan</span>
+              </div>
+              <span class="badge badge--green">Education</span>
+            </div>
+            <p>Pursuing Bachelor of Technology with a focus on software engineering, data structures, algorithms, database management, and computer networks.</p>
+            <div class="exp-item__achievements">
+              <span><i class="fas fa-check-circle"></i> Consistent top performer</span>
+              <span><i class="fas fa-check-circle"></i> Tech Club Member &amp; Event Organizer</span>
+              <span><i class="fas fa-check-circle"></i> Academic project lead</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ CERTIFICATIONS SECTION ═══════════════════════ -->
+  <section id="certifications" class="section certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Credentials</span>
+        <h2 class="section-title">Certi<span class="text-gradient">fications</span></h2>
+      </div>
+ 
+      <div class="certs__grid">
+        <div class="cert-card glass scroll-reveal">
+          <div class="cert-card__icon"><i class="fab fa-java"></i></div>
+          <div class="cert-card__body">
+            <h3>Java Programming Masterclass</h3>
+            <span class="cert-card__issuer">Udemy / Oracle</span>
+            <span class="cert-card__year">2024</span>
+          </div>
+          <div class="cert-card__badge"><i class="fas fa-medal"></i> Verified</div>
+        </div>
+        <div class="cert-card glass scroll-reveal" data-delay="0.1">
+          <div class="cert-card__icon"><i class="fas fa-leaf"></i></div>
+          <div class="cert-card__body">
+            <h3>Spring Boot &amp; Spring Cloud</h3>
+            <span class="cert-card__issuer">Coursera / Spring.io</span>
+            <span class="cert-card__year">2024</span>
+          </div>
+          <div class="cert-card__badge"><i class="fas fa-medal"></i> Verified</div>
+        </div>
+        <div class="cert-card glass scroll-reveal" data-delay="0.2">
+          <div class="cert-card__icon"><i class="fas fa-database"></i></div>
+          <div class="cert-card__body">
+            <h3>MySQL — Advanced Queries</h3>
+            <span class="cert-card__issuer">MySQL / HackerRank</span>
+            <span class="cert-card__year">2023</span>
+          </div>
+          <div class="cert-card__badge"><i class="fas fa-medal"></i> Verified</div>
+        </div>
+        <div class="cert-card glass scroll-reveal" data-delay="0.3">
+          <div class="cert-card__icon"><i class="fab fa-git-alt"></i></div>
+          <div class="cert-card__body">
+            <h3>Git &amp; GitHub — Complete Guide</h3>
+            <span class="cert-card__issuer">GitHub / Atlassian</span>
+            <span class="cert-card__year">2023</span>
+          </div>
+          <div class="cert-card__badge"><i class="fas fa-medal"></i> Verified</div>
+        </div>
+        <div class="cert-card glass scroll-reveal" data-delay="0.4">
+          <div class="cert-card__icon"><i class="fas fa-brain"></i></div>
+          <div class="cert-card__body">
+            <h3>Data Structures &amp; Algorithms</h3>
+            <span class="cert-card__issuer">GeeksForGeeks / LeetCode</span>
+            <span class="cert-card__year">2024</span>
+          </div>
+          <div class="cert-card__badge"><i class="fas fa-medal"></i> Verified</div>
+        </div>
+        <div class="cert-card glass scroll-reveal" data-delay="0.5">
+          <div class="cert-card__icon"><i class="fas fa-code-branch"></i></div>
+          <div class="cert-card__body">
+            <h3>REST API Design Best Practices</h3>
+            <span class="cert-card__issuer">Postman Academy</span>
+            <span class="cert-card__year">2025</span>
+          </div>
+          <div class="cert-card__badge"><i class="fas fa-medal"></i> Verified</div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ ACHIEVEMENTS SECTION ═══════════════════════ -->
+  <section id="achievements" class="section achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Track Record</span>
+        <h2 class="section-title"><span class="text-gradient">Achievements</span></h2>
+      </div>
+ 
+      <div class="achievements__banner glass scroll-reveal">
+        <div class="ach-stat">
+          <span class="ach-stat__num" data-target="500">0</span><span class="ach-stat__unit">+</span>
+          <span class="ach-stat__label">LeetCode Problems</span>
+        </div>
+        <div class="ach-stat__divider"></div>
+        <div class="ach-stat">
+          <span class="ach-stat__num" data-target="3">0</span><span class="ach-stat__unit"></span>
+          <span class="ach-stat__label">Hackathons Attended</span>
+        </div>
+        <div class="ach-stat__divider"></div>
+        <div class="ach-stat">
+          <span class="ach-stat__num" data-target="100">0</span><span class="ach-stat__unit">+</span>
+          <span class="ach-stat__label">GitHub Contributions</span>
+        </div>
+        <div class="ach-stat__divider"></div>
+        <div class="ach-stat">
+          <span class="ach-stat__num" data-target="5">0</span><span class="ach-stat__unit">★</span>
+          <span class="ach-stat__label">HackerRank Java</span>
+        </div>
+      </div>
+ 
+      <div class="achievements__grid">
+        <div class="ach-card glass scroll-reveal">
+          <div class="ach-card__icon ach-card__icon--gold"><i class="fas fa-trophy"></i></div>
+          <div class="ach-card__content">
+            <h3>Hackathon Top 5</h3>
+            <p>Reached final round of State-level Hackathon, building a real-time inventory system in 24 hours.</p>
+          </div>
+        </div>
+        <div class="ach-card glass scroll-reveal" data-delay="0.1">
+          <div class="ach-card__icon ach-card__icon--blue"><i class="fas fa-star"></i></div>
+          <div class="ach-card__content">
+            <h3>5-Star Java — HackerRank</h3>
+            <p>Achieved 5-star gold badge in Java on HackerRank through consistent competitive practice.</p>
+          </div>
+        </div>
+        <div class="ach-card glass scroll-reveal" data-delay="0.2">
+          <div class="ach-card__icon ach-card__icon--purple"><i class="fas fa-code"></i></div>
+          <div class="ach-card__content">
+            <h3>500+ LeetCode Problems</h3>
+            <p>Solved 500+ problems across Easy, Medium, and Hard categories, building a strong DSA foundation.</p>
+          </div>
+        </div>
+        <div class="ach-card glass scroll-reveal" data-delay="0.3">
+          <div class="ach-card__icon ach-card__icon--green"><i class="fab fa-github"></i></div>
+          <div class="ach-card__content">
+            <h3>Open Source Contributor</h3>
+            <p>Contributed to 3+ open source Java projects on GitHub with accepted pull requests.</p>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="scroll-reveal">
+        <h3 class="subsection-title">Coding Profiles</h3>
+        <div class="profiles__grid">
+          <a href="#" class="profile-card glass" target="_blank">
+            <i class="fas fa-code profile-card__icon"></i>
+            <div>
+              <span class="profile-card__platform">LeetCode</span>
+              <span class="profile-card__stat">500+ Problems</span>
+            </div>
+            <i class="fas fa-external-link-alt profile-card__arrow"></i>
+          </a>
+          <a href="#" class="profile-card glass" target="_blank">
+            <i class="fas fa-star profile-card__icon"></i>
+            <div>
+              <span class="profile-card__platform">HackerRank</span>
+              <span class="profile-card__stat">5★ Java</span>
+            </div>
+            <i class="fas fa-external-link-alt profile-card__arrow"></i>
+          </a>
+          <a href="#" class="profile-card glass" target="_blank">
+            <i class="fab fa-github profile-card__icon"></i>
+            <div>
+              <span class="profile-card__platform">GitHub</span>
+              <span class="profile-card__stat">@Aakashsharmax</span>
+            </div>
+            <i class="fas fa-external-link-alt profile-card__arrow"></i>
+          </a>
+          <a href="#" class="profile-card glass" target="_blank">
+            <i class="fas fa-fire profile-card__icon"></i>
+            <div>
+              <span class="profile-card__platform">GeeksforGeeks</span>
+              <span class="profile-card__stat">Active Coder</span>
+            </div>
+            <i class="fas fa-external-link-alt profile-card__arrow"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ GITHUB SECTION ═══════════════════════ -->
+  <section id="github" class="section github-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Open Source</span>
+        <h2 class="section-title">GitHub <span class="text-gradient">Activity</span></h2>
+      </div>
+ 
+      <div class="github__stats scroll-reveal">
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=@Aakashsharmax&show_icons=true&theme=transparent&hide_border=true&title_color=6366f1&icon_color=8b5cf6&text_color=a1a1aa&bg_color=00000000"
+          alt="GitHub Stats"
+          class="github__stats-img"
+          onerror="this.style.display='none'; document.getElementById('githubFallback').style.display='flex'"
+        />
+        <img
+          src="https://github-readme-streak-stats.herokuapp.com/?user=Aakashsharmax&theme=transparent&hide_border=true&ring=6366f1&fire=8b5cf6&currStreakLabel=a1a1aa&background=00000000"
+          alt="GitHub Streak"
+          class="github__stats-img"
+          onerror="this.style.display='none'"
+        />
+      </div>
+ 
+      <div class="github__fallback glass scroll-reveal" id="githubFallback" style="display:none">
+        <div class="github__fallback-inner">
+          <i class="fab fa-github"></i>
+          <div>
+            <h3>@Aakashsharmax</h3>
+            <p>Check out my repositories and contributions on GitHub</p>
+          </div>
+          <a href="https://github.com/Aakashsharmax" class="btn btn--primary" target="_blank">View Profile</a>
+        </div>
+      </div>
+ 
+      <div class="github__cta scroll-reveal">
+        <a href="https://github.com/Aakashsharmax" class="btn btn--ghost" target="_blank">
+          <i class="fab fa-github"></i> View GitHub Profile
+        </a>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ TESTIMONIALS SECTION ═══════════════════════ -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What People Say</span>
+        <h2 class="section-title">Testi<span class="text-gradient">monials</span></h2>
+      </div>
+ 
+      <div class="testimonials__track-wrap">
+        <div class="testimonials__track" id="testimonialsTrack">
+          <div class="testi-card glass">
+            <div class="testi-card__stars">★★★★★</div>
+            <p>"Aakash delivered clean, well-documented Java code that exceeded our expectations. His understanding of Spring Boot and database optimization is impressive for someone at his stage."</p>
+            <div class="testi-card__author">
+              <div class="testi-card__avatar">MR</div>
+              <div>
+                <span class="testi-card__name">Mentor — Tech Startup</span>
+                <span class="testi-card__role">Senior Java Developer</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card glass">
+            <div class="testi-card__stars">★★★★★</div>
+            <p>"One of the most self-motivated students I've taught. Aakash goes beyond the curriculum, always exploring new patterns and contributing quality code to team projects."</p>
+            <div class="testi-card__author">
+              <div class="testi-card__avatar">PS</div>
+              <div>
+                <span class="testi-card__name">Prof. Sharma</span>
+                <span class="testi-card__role">Computer Science Faculty</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card glass">
+            <div class="testi-card__stars">★★★★★</div>
+            <p>"Worked with Aakash during our hackathon. His problem-solving speed and API design skills were a huge asset. We built a full backend in 12 hours — couldn't have done it without him."</p>
+            <div class="testi-card__author">
+              <div class="testi-card__avatar">RK</div>
+              <div>
+                <span class="testi-card__name">Rahul K.</span>
+                <span class="testi-card__role">Hackathon Teammate</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card glass">
+            <div class="testi-card__stars">★★★★★</div>
+            <p>"Aakash's code reviews are thorough and constructive. He has a great eye for optimization opportunities and always suggests scalable architecture patterns."</p>
+            <div class="testi-card__author">
+              <div class="testi-card__avatar">NJ</div>
+              <div>
+                <span class="testi-card__name">Nikhil J.</span>
+                <span class="testi-card__role">Fellow Developer</span>
+              </div>
+            </div>
+          </div>
+          <!-- Duplicates for seamless loop -->
+          <div class="testi-card glass">
+            <div class="testi-card__stars">★★★★★</div>
+            <p>"Aakash delivered clean, well-documented Java code that exceeded our expectations. His understanding of Spring Boot and database optimization is impressive for someone at his stage."</p>
+            <div class="testi-card__author">
+              <div class="testi-card__avatar">MR</div>
+              <div>
+                <span class="testi-card__name">Mentor — Tech Startup</span>
+                <span class="testi-card__role">Senior Java Developer</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card glass">
+            <div class="testi-card__stars">★★★★★</div>
+            <p>"One of the most self-motivated students I've taught. Aakash goes beyond the curriculum, always exploring new patterns and contributing quality code to team projects."</p>
+            <div class="testi-card__author">
+              <div class="testi-card__avatar">PS</div>
+              <div>
+                <span class="testi-card__name">Prof. Sharma</span>
+                <span class="testi-card__role">Computer Science Faculty</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ CONTACT SECTION ═══════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+      </div>
+ 
+      <div class="contact__grid">
+        <div class="contact__info scroll-reveal">
+          <h3 class="contact__tagline">Open to new opportunities</h3>
+          <p>Whether you're looking for a Java Developer intern, a fresh full-time hire, or just want to talk tech — my inbox is always open.</p>
+ 
+          <div class="contact__details">
+            <div class="contact__detail-item">
+              <div class="contact__detail-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact__detail-label">Email</span>
+                <a href="mailto:aakashsharmax01@gmail.com" class="contact__detail-value">aakashsharmax01@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact__detail-item">
+              <div class="contact__detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact__detail-label">Location</span>
+                <span class="contact__detail-value">Jaipur, Rajasthan, India</span>
+              </div>
+            </div>
+            <div class="contact__detail-item">
+              <div class="contact__detail-icon"><i class="fas fa-circle available-dot"></i></div>
+              <div>
+                <span class="contact__detail-label">Availability</span>
+                <span class="contact__detail-value available">Open to Work — Immediately</span>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="contact__socials">
+            <a href="https://github.com/Aakashsharmax" class="social-btn" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/aakash-sharma-882079330/" class="social-btn" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" target="_blank" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+          </div>
+        </div>
+ 
+        <div class="contact__form-wrap scroll-reveal" data-delay="0.2">
+          <form class="contact__form glass" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName" class="form-label">Your Name</label>
+              <input type="text" id="contactName" class="form-input" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail" class="form-label">Email Address</label>
+              <input type="email" id="contactEmail" class="form-input" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactSubject" class="form-label">Subject</label>
+              <input type="text" id="contactSubject" class="form-input" placeholder="Job Opportunity / Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Message</label>
+              <textarea id="contactMessage" class="form-input form-textarea" placeholder="Tell me about the role or project..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full btn--magnetic">
+              <span id="formBtnText">Send Message</span>
+              <i class="fas fa-paper-plane" id="formBtnIcon"></i>
+            </button>
+            <div class="form-success" id="formSuccess" style="display:none">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="nav__logo"><span class="nav__logo-bracket">&lt;</span>AS<span class="nav__logo-bracket">/&gt;</span></span>
+          <p>Aakash Sharma — Java Developer<br />Jaipur, Rajasthan, India</p>
+        </div>
+        <div class="footer__links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__copy">
+          <span>Designed &amp; Built by Aakash Sharma &copy; 2026</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+ 
+  <!-- ═══════════════════════ FAB ═══════════════════════ -->
+  <div class="fab-container" id="fabContainer">
+    <button class="fab-main" id="fabMain" aria-label="Quick contact">
+      <i class="fas fa-bolt" id="fabIcon"></i>
+    </button>
+    <div class="fab-menu" id="fabMenu">
+      <a href="mailto:aakashsharmax01@gmail.com" class="fab-item" data-tip="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/aakash-sharma-882079330/" class="fab-item" data-tip="LinkedIn" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="https://github.com/Aakashsharmax" class="fab-item" data-tip="GitHub" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="Aakash_Sharma_Resume.docx" class="fab-item" data-tip="Resume" download="Aakash_Sharma_Resume.docx">
+        <i class="fas fa-download"></i>
+      </a>
+    </div>
+  </div>
+ 
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+ 
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+ 
